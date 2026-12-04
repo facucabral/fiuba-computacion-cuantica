@@ -24,6 +24,9 @@
   border-radius: 10px; border: 1px solid var(--vidrio-borde); background: var(--vidrio);
   font-weight: 700; font-size: 13px; letter-spacing: -0.02em; text-decoration: none;
 }
+.logo-kb { color: var(--texto); transition: transform var(--duracion-rapida) var(--curva-suave); }
+.logo-kb:hover { transform: rotate(-8deg) scale(1.06); }
+.logo-kb svg { width: 16px; height: 16px; display: block; }
 
 .boton-icono {
   display: inline-grid; place-items: center; width: 38px; height: 38px;
@@ -141,4 +144,3 @@
   .navegacion-pie { grid-template-columns: 1fr; }
   .navegacion-pie .siguiente { grid-column: 1; }
 }
-.logo-kb .isotipo-kb { width: 18px; height: 18px; }
