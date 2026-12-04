@@ -141,3 +141,4 @@
   .navegacion-pie { grid-template-columns: 1fr; }
   .navegacion-pie .siguiente { grid-column: 1; }
 }
+.logo-kb .isotipo-kb { width: 18px; height: 18px; }
